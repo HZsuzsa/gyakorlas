@@ -1,1 +1,4 @@
 egy
+kettő
+három
+négy
